@@ -12,4 +12,13 @@ public class EmpregadorComissionado extends Empregado {
         return totalDeVendas * comissao / 100;
     }
 
+    @Override
+    public String toString() {
+        return "EmpregadorComissionado{" +
+                "comissao=" + comissao +
+                ", totalDeVendas=" + totalDeVendas +
+                ", matricula=" + matricula +
+                ", nome='" + nome + '\'' +
+                '}';
+    }
 }
